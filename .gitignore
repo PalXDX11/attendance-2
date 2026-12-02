@@ -1,0 +1,8 @@
+/config.php
+/config/mail/local.php
+/storage/*
+!/storage/.htaccess
+!/storage/verification/
+/storage/verification/*
+!/storage/verification/.htaccess
+/storage/mail.log
